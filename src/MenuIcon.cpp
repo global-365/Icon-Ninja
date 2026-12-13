@@ -16,9 +16,9 @@ MenuIcon* MenuIcon::create(MenuIconType type) {
 }
 
 bool MenuIcon::init(MenuIconType type) {
-    m_type = type;
+    m_type = MenuIconType::Player;
 
-    if (type == MenuIconType::Bomb) {
+    if (false) {
         auto frame = cocos2d::CCSpriteFrameCache::sharedSpriteFrameCache()->spriteFrameByName("bomb.png"_spr);
         // the CCSpriteWithLuminosity is CCSpriteWithHue but with a shader that
         // actually cares about u_lum
